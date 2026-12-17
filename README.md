@@ -1,6 +1,6 @@
 # 📦 Inventory Report – Power BI
 
-An interactive Power BI report that monitors inventory value, stock quantity and inventory turnover across warehouses, products and vendors (01/06/2015 – 12/31/2017).
+An interactive Power BI report that monitors inventory value, stock quantity and inventory turnover across warehouses, products and vendors **(01/06/2015 – 12/31/2017)**.
 
 ## 🎯 Business problem
 Management needs one place to answer:
